@@ -3,13 +3,15 @@ package main
 import (
 	"strings"
 	"unicode"
+	"unicode/utf8"
 )
 
 const minLen = 3
 
 // tokenize converts to lowercase, splits into words discarding any
 // character that is not a letter (removes simple punctuation), and
-// ignores words shorter than minLen characters.
+// ignores words shorter than minLen characters. Length is counted in
+// runes, not bytes, so accented words are measured correctly.
 func tokenize(text string) []string {
 	lower := strings.ToLower(text)
 	fields := strings.FieldsFunc(lower, func(r rune) bool {
@@ -17,7 +19,7 @@ func tokenize(text string) []string {
 	})
 	words := fields[:0]
 	for _, w := range fields {
-		if len(w) >= minLen {
+		if utf8.RuneCountInString(w) >= minLen {
 			words = append(words, w)
 		}
 	}

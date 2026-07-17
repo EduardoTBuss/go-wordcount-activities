@@ -1,8 +1,20 @@
-# Binários compilados
+# Compiled binaries
 *.exe
-*.out
-*.test
+*.exe~
+*.dll
+*.so
+*.dylib
+activity-a/concurrent-wordcount
+activity-b/wordfreq
 
-# Cobertura
+# Go test output
+*.test
+*.out
+
+# Coverage
 *.cover
-coverage.txt
+coverage.*
+
+# IDE directories
+.vscode/
+.idea/

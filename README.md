@@ -29,9 +29,9 @@ AI was used and evaluated critically.
 Each folder is an independent Go module — enter the desired folder and run:
 
 ```bash
-cd activity-a && go test   # activity A tests
-cd activity-b && go test   # activity B tests
-cd activity-c && go test   # activity C tests
+(cd activity-a && go test)   # activity A tests
+(cd activity-b && go test)   # activity B tests
+(cd activity-c && go test)   # activity C tests
 ```
 
 Detailed instructions (including how to run the programs of activities A

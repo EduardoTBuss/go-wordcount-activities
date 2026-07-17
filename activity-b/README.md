@@ -18,9 +18,10 @@ the overhead swallows the gain.
 Requires Go installed (developed with Go 1.26.4).
 
 ```bash
-# Download the reference dataset ("A Christmas Carol", Charles Dickens)
-curl -L -o AChristmasCarol_CharlesDickens_English.txt \
-  https://raw.githubusercontent.com/FilipeLopesPires/LargeText-WordCount/main/datasets/AChristmasCarol_CharlesDickens/AChristmasCarol_CharlesDickens_English.txt
+# The reference dataset ("A Christmas Carol", Charles Dickens) is already
+# included in this folder; to re-download it:
+# curl -L -o AChristmasCarol_CharlesDickens_English.txt \
+#   https://raw.githubusercontent.com/FilipeLopesPires/LargeText-WordCount/main/datasets/AChristmasCarol_CharlesDickens/AChristmasCarol_CharlesDickens_English.txt
 
 # Run with the default number of workers (= runtime.NumCPU())
 go run . AChristmasCarol_CharlesDickens_English.txt

@@ -7,9 +7,9 @@ version serves as the reference to validate the concurrent one.
 ## How to run
 
 ```bash
-# download the dataset (once)
-curl -L -o AChristmasCarol_CharlesDickens_English.txt \
-  https://raw.githubusercontent.com/FilipeLopesPires/LargeText-WordCount/main/datasets/AChristmasCarol_CharlesDickens/AChristmasCarol_CharlesDickens_English.txt
+# the dataset is already included in this folder; to re-download it:
+# curl -L -o AChristmasCarol_CharlesDickens_English.txt \
+#   https://raw.githubusercontent.com/FilipeLopesPires/LargeText-WordCount/main/datasets/AChristmasCarol_CharlesDickens/AChristmasCarol_CharlesDickens_English.txt
 
 # run (workers = number of CPUs by default)
 go run . AChristmasCarol_CharlesDickens_English.txt

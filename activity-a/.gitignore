@@ -1,9 +1,0 @@
-# Binários compilados
-/conta-palavras-go
-/go-concurrent-wordcount
-*.exe
-*.test
-*.out
-
-# Cobertura
-coverage.*
