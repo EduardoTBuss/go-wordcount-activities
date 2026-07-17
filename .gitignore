@@ -1,0 +1,8 @@
+# Binários compilados
+*.exe
+*.out
+*.test
+
+# Cobertura
+*.cover
+coverage.txt

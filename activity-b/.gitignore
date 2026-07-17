@@ -1,0 +1,16 @@
+# Binários compilados
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+wordfreq
+concurrent-word-frequency-go
+
+# Saída de teste do Go
+*.test
+*.out
+
+# Diretórios de IDE
+.vscode/
+.idea/
